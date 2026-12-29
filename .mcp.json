@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "woowee": {
+      "type": "http",
+      "url": "https://chat.woowee.ai/mcp"
+    }
+  }
+}

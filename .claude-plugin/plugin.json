@@ -1,0 +1,20 @@
+{
+  "name": "woowee",
+  "displayName": "WOOWEE",
+  "version": "1.0.0",
+  "description": "Order from your favourite local restaurants, right in the chat. Tell Claude what you're craving, your budget and where you are, and WOOWEE finds local restaurants by cuisine and price, shows their live menus with photos, answers your questions about the restaurant and its dishes, and builds your order. You check out and pay on the restaurant's own website.",
+  "author": {
+    "name": "WOOWEE",
+    "email": "hello@woowee.ai",
+    "url": "https://www.woowee.ai"
+  },
+  "homepage": "https://www.woowee.ai",
+  "repository": "https://github.com/askjasmine/woowee-plugin",
+  "license": "MIT",
+  "keywords": ["restaurants", "food", "takeout", "delivery", "menu", "local", "ordering"],
+  "icon": "./assets/woowee-logo.png",
+  "documentationUrl": "https://github.com/askjasmine/woowee-plugin#readme",
+  "supportUrl": "https://www.woowee.ai",
+  "privacyPolicyUrl": "https://www.woowee.ai/pages/privacy-policy",
+  "termsOfServiceUrl": "https://www.woowee.ai/pages/terms-of-use"
+}
