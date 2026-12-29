@@ -12,7 +12,7 @@
   "repository": "https://github.com/askjasmine/woowee-plugin",
   "license": "MIT",
   "keywords": ["restaurants", "food", "takeout", "delivery", "menu", "local", "ordering"],
-  "icon": "./assets/woowee-logo.png",
+  "icon": "./.claude-plugin/icon.png",
   "documentationUrl": "https://github.com/askjasmine/woowee-plugin#readme",
   "supportUrl": "https://www.woowee.ai",
   "privacyPolicyUrl": "https://www.woowee.ai/pages/privacy-policy",
