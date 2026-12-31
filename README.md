@@ -1,5 +1,3 @@
-<p align="center"><img src="assets/woowee-logo.png" alt="WOOWEE" width="120"></p>
-
 # WOOWEE
 
 Order from your favourite local restaurants, right in the chat. Tell Claude what you're craving, your budget and where you are, and WOOWEE finds local restaurants by cuisine and price, shows their live menus with photos, answers your questions about the restaurant and its dishes, and builds your order. You check out and pay on the restaurant's own website.
